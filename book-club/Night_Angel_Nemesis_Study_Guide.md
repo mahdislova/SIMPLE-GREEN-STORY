@@ -26,7 +26,7 @@ This guide explains the book in simple words. It is a companion, not a replaceme
 
 **The frame.** Viridiana ("Vi"), a former assassin who has joined a sisterhood of mages called the Chantry, is locked in a library with a magical book. It is Kylar Stern's own account of what happened, and only she can read it. The Sisters think Kylar is dead and want to find his body, because of the powerful magical object he carried. She has three days.
 
-**The kidnapping.** Kylar is an immortal assassin, known as the Night Angel, and he is grieving for his wife, Elene. His friend, High King Logan, asks him to protect his baby twin sons. Both babies are stolen. The man Kylar sees doing it is Lord Repha'im. (Ch. [17](#ch-17))
+**The kidnapping.** Kylar is an immortal assassin, known as the Night Angel, and he is grieving for his wife, Elene. His friend, High King Logan, asks him to protect his baby twin sons. Both babies are taken on the same night. Kylar sees Lord Repha'im carry off one of them, Caedan. The other, Kiern, is already gone when Kylar gets there, and we never learn who took him. (Ch. [17](#ch-17))
 
 **The hunt.** Kylar teams up with Phaena, a musician and spy, to steal what he thinks is a magical compass. The trail leads to a party at Castle Stormfast, where he works out that the "treasure" is really one of the babies. (Ch. [54](#ch-54)) Repha'im takes the child aboard a gigantic storm-driven ship, and Kylar gets himself on board.
 
@@ -268,7 +268,7 @@ The chapter lists show where a character is present in the scene. People are oft
 **Who:** The babies everyone is fighting over. **Kiern** gives prophetic dreams to people who hold him. **Caedan** cancels magic.
 
 **What happens to them**
-- Both are stolen (Ch. [17](#ch-17)) and then separated (Ch. [48](#ch-48)).
+- Both are taken on the same night (Ch. [17](#ch-17)). Repha'im takes Caedan. Kiern's crib is already empty, and nobody finds his trail (Ch. [48](#ch-48), [104](#ch-104)).
 - They are not really twins. Jenine was pregnant with one child, and Dorian moved Elene's unborn baby into her womb. Caedan is the son of Kylar and Elene (Ch. [73](#ch-73)).
 
 **At the end:** Caedan is alive, without magic, and held by the Chantry (Ch. [103](#ch-103)). Kiern is still missing (Ch. [104](#ch-104)).
@@ -281,7 +281,7 @@ The chapter lists show where a character is present in the scene. People are oft
 **Who:** The villain: rich, handsome, clever and probably not human. His eyes can turn green, with slit pupils.
 
 **What happens to him**
-- He is humiliated by Logan at court (Ch. [13](#ch-13)), then steals the twins (Ch. [17](#ch-17)).
+- He is humiliated by Logan at court (Ch. [13](#ch-13)), then kidnaps Caedan (Ch. [17](#ch-17)). He looks into Kiern's empty crib and curses, so he had probably expected to find both babies.
 - He becomes the empress's King in the West (Ch. [48](#ch-48)).
 - He tries to recruit Kylar by making him choose who dies (Ch. [75](#ch-75)).
 - He says that worse enemies are coming and that he is the only one preparing for them (Ch. [74](#ch-74), [81](#ch-81)).
@@ -495,7 +495,9 @@ The chapter lists show where a character is present in the scene. People are oft
 <a id="open"></a>
 ## Questions the book leaves open
 
-- Where is Kiern, and who has him?
+- Who took Kiern? He was gone before Repha'im reached the nursery (Ch. [17](#ch-17)). Momma K wonders whether there was more than one team (Ch. [19](#ch-19)). Where is he now?
+- Was the kidnapping the empress's idea from the start? Kylar suspects so (Ch. [82](#ch-82), [104](#ch-104)), but it is never proved.
+- What exactly was the Chantry team trying to do that night, when Vi drugged Kylar (Ch. [101](#ch-101))?
 - Did Phaena survive?
 - Will Kylar ever learn that his son is alive? What will that do to him?
 - Who shot the warning arrow in Ch. [31](#ch-31)? Was it Durzo? Where is he, and what happened to his first apprentice?
@@ -887,10 +889,11 @@ The spike, chain and manacle are the punishment he builds for himself in [Chapte
 - Kylar guards the castle from the rooftops. Vi visits, they are painfully awkward, and he misses every hint that she came for him.
 - The wine a servant gave her is poisoned. She knocks it from his hand. His Talent goes blank and he smashes into a wall and falls.
 - In the nursery one twin is already gone. He picks up Caedan, bleeding on him, and feels powerful magic in the child.
-- Repha'im takes a nursemaid hostage. Kylar will not throw through her to hit him, so Repha'im kills her anyway and passes the baby to a cloaked accomplice.
+- Repha'im bursts in and seizes a nursemaid who is holding Caedan. He looks into the other crib, finds it empty and curses.
+- Kylar will not throw through her to hit him, so Repha'im kills her anyway and passes the baby to a cloaked accomplice.
 - Kylar throws himself out of the window. A thrown sword sticks in marble beside his throat.
 
-> **Why it matters:** The kidnapping drives the rest of the book, and Kylar's refusal to sacrifice an innocent is what lets it happen.
+> **Why it matters:** The kidnapping drives the rest of the book, and Kylar's refusal to sacrifice an innocent is what lets Repha'im get away with Caedan. Notice the curse: Repha'im does not seem to have Kiern, so someone else may have taken him first.
 
 <details><summary>Looking back (spoilers for later chapters)</summary>
 
@@ -931,7 +934,7 @@ She blames herself because she did it ([Chapter 101](#ch-101)).
 **Who:** Kylar, Momma K
 
 - Kylar wakes three days later. Both twins are gone, Vi has been taken back to the Chantry, and an attack on Dorian was fought off by his friend Feir Cousat.
-- Kylar is the only witness who can name Repha'im, and he is a biased one. Momma K thinks Repha'im wants the throne, so the babies must simply vanish.
+- Kylar is the only witness who can name Repha'im, and he is a biased one. Momma K wonders if two or three different teams were involved. She thinks Repha'im wants the throne, so the babies must simply vanish.
 - She will not say where her husband Durzo is ("We had words").
 - He now asks for the Compass job. His three rules: no travel, nothing that crosses the Chantry, no partners.
 
